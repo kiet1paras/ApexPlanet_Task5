@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DogCare - Your Pup's Best Friend</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./dog.css" />
+  <link rel="icon" type="image/png" href="./images/labrador-retriever-1210559_1280.jpg" />
+
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <h1 class="logo">DogCare 🐾</h1>
+      <nav>
+        <ul id="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero">
+    <div class="container hero-content">
+      <h2>Your Dog Deserves Best</h2>
+      <p>We provide top-quality care, grooming, and love for your furry friend.</p>
+      <a href="#services" class="btn">Explore Services</a>
+    </div>
+  </section>
+
+  <section id="about">
+  <div class="container">
+    <h2>Who We Are</h2>
+    <p>At <strong>DogCare</strong>, we believe your dog deserves more than just food and walks — they deserve a life full of love, care, and attention. With our experienced handlers and tailored services, we make sure every dog feels at home.</p>
+    <p>From pampered grooming sessions to playful days at our facility, every experience is crafted with compassion and professionalism. Join hundreds of dog parents who trust us with their furry family members.</p>
+  </div>
+</section>
+
+
+  <section id="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="service-cards">
+        <div class="card">
+          <h3>Grooming</h3>
+          <p>Top-tier grooming services for dogs of all breeds.</p>
+        </div>
+        <div class="card">
+          <h3>Training</h3>
+          <p>Behavioral training from certified dog trainers.</p>
+        </div>
+        <div class="card">
+          <h3>Walking</h3>
+          <p>Daily dog walking with GPS tracking.</p>
+        </div>
+        <div class="card">
+          <h3>Boarding</h3>
+          <p>Overnight and vacation boarding in loving environments.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <h2>Our Happy Clients</h2>
+      <div class="gallery-grid">
+        <img src="./images/the-rock-51-133a6625913d495b916bf0f45af661a9.jpg" alt="Dog 1">
+        <img src="./images/tadeusz-lakota-tk5LWGNiWVs-unsplash.webp" alt="Dog 2">
+        <img src="./images/istockphoto-1204163981-612x612.jpg" alt="Dog 3" height="290px">
+        <img src="./images/man-with-dog-stockcake.jpg" alt="Dog 4">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Email Address" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 DogCare. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./dog.js"></script>
+</body>
+</html>
